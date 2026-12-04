@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Clark Construction (US / EN) — 100% Employee-Owned General Contracting, Civil Infrastructure, Buildings, Industrial & Smart Construction." />
+  <title>Clark Construction | United States (EN) — Building a Better Future, Together</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body data-page="home">
+  <div id="siteShellHeader"></div>
+
+  <main id="main-content">
+    <!-- 1. Hero Showcase Slider (PCL Full-Bleed Video + 3-Tab Story Bar) -->
+    <section class="hero" id="top" aria-label="Featured Highlights" data-scroll-scrub="hero">
+      <div class="hero-slides" id="heroSlides"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-grid-fx" aria-hidden="true"></div>
+
+      <div class="container hero-foreground">
+        <div class="hero-copy" id="heroCopy">
+          <span class="hero-eyebrow" id="heroEyebrow"></span>
+          <h1 class="hero-title" id="heroTitle"></h1>
+          <p class="hero-subtitle" id="heroSubtitle"></p>
+          <div class="hero-cta-row">
+            <a href="who-we-are.html" class="btn btn-gold btn-lg" id="heroPrimaryCta">Read Story</a>
+            <a href="our-work.html" class="btn btn-outline-light btn-lg" id="heroSecondaryCta">Explore Our Work</a>
+          </div>
+        </div>
+
+        <aside class="hero-stat-card" aria-live="polite">
+          <span class="hero-stat-card__bar"></span>
+          <div class="hero-stat-card__value" id="heroStatValue">$11.4B</div>
+          <div class="hero-stat-card__label" id="heroStatLabel">Annual U.S. &amp; North American Volume</div>
+        </aside>
+      </div>
+
+      <div class="hero-bottom-bar">
+        <div class="container hero-controls">
+          <div class="hero-story-tabs" id="heroDots" role="tablist" aria-label="Hero story selection"></div>
+          <div class="hero-nav-btns">
+            <button type="button" id="heroPrevBtn" class="hero-ctrl-btn" aria-label="Previous story">&#8592;</button>
+            <button type="button" id="heroPauseBtn" class="hero-ctrl-btn" aria-label="Pause video and rotation">&#10074;&#10074;</button>
+            <button type="button" id="heroNextBtn" class="hero-ctrl-btn" aria-label="Next story">&#8594;</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. Animated Impact Metrics Bar -->
+    <section class="metrics-strip" aria-label="Key Performance Metrics">
+      <div class="container metrics-grid" id="metricsGrid"></div>
+    </section>
+
+    <!-- 3. What We Do — Market Sectors & Capabilities -->
+    <section class="section sectors-section" id="sectors">
+      <div class="container">
+        <div class="section-header section-header--split reveal-on-scroll" data-scroll-scrub="rule">
+          <div>
+            <span class="section-kicker">WHAT WE DO</span>
+            <h2 class="section-title">Integrated Expertise Across Every Market Sector</h2>
+            <span class="scroll-rule" aria-hidden="true"></span>
+          </div>
+          <div>
+            <p class="section-lead">
+              From landmark urban towers and acute-care hospitals to heavy civil bridges and clean-energy industrial plants, we bring certainty from preconstruction to commissioning.
+            </p>
+            <a href="what-we-do.html" class="text-link-btn" style="margin-top:0.75rem;">Explore All Capabilities &rarr;</a>
+          </div>
+        </div>
+
+        <div class="sector-tabs" id="sectorTabs" role="tablist" aria-label="Construction Sectors"></div>
+        <div class="sector-panel" id="sectorPanel" role="tabpanel" data-scroll-scrub="media"></div>
+      </div>
+    </section>
+
+    <!-- 4. Our Work — Interactive Featured Projects Portfolio -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+        <div class="section-header section-header--split reveal-on-scroll" data-scroll-scrub="rule">
+          <div>
+            <span class="section-kicker">OUR WORK</span>
+            <h2 class="section-title">Featured U.S. Projects</h2>
+            <span class="scroll-rule" aria-hidden="true"></span>
+          </div>
+          <div class="project-filters">
+            <div class="filter-pills" id="sectorFilterPills" role="group" aria-label="Filter projects by sector"></div>
+            <select id="regionFilterSelect" class="filter-select" aria-label="Filter projects by U.S. region">
+              <option value="All">All U.S. Regions</option>
+              <option value="West">West</option>
+              <option value="South">South</option>
+              <option value="Northeast">Northeast</option>
+              <option value="Midwest">Midwest</option>
+            </select>
+            <a href="our-work.html" class="btn btn-green btn-sm">Full Portfolio</a>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Who We Are — Employee Ownership & Core Pillars -->
+    <section class="section ownership-section" id="ownership">
+      <div class="container ownership-grid">
+        <div class="ownership-media reveal-left" data-scroll-scrub="media">
+          <div class="ownership-photo-wrap">
+            <img src="assets/images/pcl/nisku-mod-yard.jpg" data-remote="https://www.pcl.com/content/dam/people-working/PCL%20-%20Nisku%20Mod%20Yard%20-%20June%2010,%202016-57-min.jpg" data-fallback="assets/images/hero-skyline.jpg" alt="Clark Construction employee-owners collaborating on site" loading="lazy" />
+            <div class="ownership-badge">
+              <strong>100%</strong>
+              <span>Employee-Owned</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="ownership-content reveal-right">
+          <span class="section-kicker section-kicker--gold">WE ARE CLARK</span>
+          <h2 class="section-title section-title--light">Safety: A Way of Life. Driven by Ownership.</h2>
+          <p class="ownership-lead">
+            Our 100% employee-owned model means every project manager, superintendent, engineer, and craft professional has a personal stake in protecting your budget, schedule, and vision.
+          </p>
+
+          <div class="pillars-grid" id="pillarsGrid"></div>
+          <div style="margin-top:1.5rem;">
+            <a href="who-we-are.html" class="btn btn-gold btn-sm">About Clark Construction &rarr;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Smart Construction & Innovation Lab -->
+    <section class="section innovation-section" id="innovation">
+      <div class="container">
+        <div class="section-header section-header--center reveal-on-scroll" data-scroll-scrub="rule">
+          <span class="section-kicker">SMART CONSTRUCTION</span>
+          <h2 class="section-title">Engineering Possibility Through Technology</h2>
+          <span class="scroll-rule scroll-rule--center" aria-hidden="true"></span>
+          <p class="section-lead">
+            We deploy digital twins, live IoT sensor networks, autonomous reality capture, and offsite modular fabrication to eliminate rework and accelerate schedules.
+          </p>
+        </div>
+
+        <div class="innovation-console reveal-on-scroll">
+          <div class="innovation-nav" id="innovationNav" role="tablist" aria-label="Smart construction technologies"></div>
+          <div class="innovation-stage" id="innovationStage"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Insights & Newsroom ("Groundbreakers") -->
+    <section class="section insights-section" id="insights">
+      <div class="container">
+        <div class="section-header section-header--split reveal-on-scroll" data-scroll-scrub="rule">
+          <div>
+            <span class="section-kicker">GROUNDBREAKERS &amp; INSIGHTS</span>
+            <h2 class="section-title">Perspectives Shaping the Built Environment</h2>
+            <span class="scroll-rule" aria-hidden="true"></span>
+          </div>
+          <div style="display:flex;gap:0.75rem;align-items:center;flex-wrap:wrap;justify-content:flex-end;">
+            <div class="filter-pills" id="insightCategoryPills" role="group" aria-label="Filter insights"></div>
+            <a href="insights.html" class="btn btn-green btn-sm">All Insights</a>
+          </div>
+        </div>
+
+        <div class="insights-grid" id="insightsGrid"></div>
+      </div>
+    </section>
+
+    <!-- 8. U.S. District Office Finder & Careers -->
+    <section class="section offices-section" id="offices">
+      <div class="container offices-layout">
+        <div class="offices-panel reveal-on-scroll">
+          <span class="section-kicker">LOCAL STRENGTH, NATIONAL SCALE</span>
+          <h2 class="section-title">U.S. District Offices</h2>
+          <p class="section-lead">Find your regional Clark Construction partner across major U.S. markets.</p>
+          <div class="office-search-bar">
+            <input type="search" id="officeSearchInput" placeholder="Search by city, state, or specialty (e.g., Denver, Healthcare, Industrial)..." aria-label="Search U.S. district offices" />
+          </div>
+          <div class="offices-grid" id="officesGrid"></div>
+        </div>
+
+        <aside class="careers-card reveal-right" id="careers">
+          <span class="section-kicker section-kicker--gold">CAREERS AT CLARK</span>
+          <h3>Build Your Legacy as an Employee-Owner</h3>
+          <p>
+            Join thousands of builders, engineers, virtual construction specialists, and skilled tradespeople shaping North America’s most iconic projects.
+          </p>
+          <ul class="careers-tracks">
+            <li><strong>Experienced Professionals</strong><span>Project Management, Estimating &amp; VDC</span></li>
+            <li><strong>Skilled Trades &amp; Craft</strong><span>Direct-Hire Field Leadership &amp; Safety</span></li>
+            <li><strong>Students &amp; Veterans</strong><span>Paid Co-Ops, Internships &amp; SkillBridge</span></li>
+          </ul>
+          <div class="careers-actions">
+            <a href="careers.html" class="btn btn-gold btn-block">Explore Careers &amp; Open Roles (275+)</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- 9. Pre-Footer Call to Action -->
+    <section class="cta-banner">
+      <div class="container cta-banner__inner reveal-on-scroll">
+        <div>
+          <span class="section-kicker section-kicker--gold">PARTNER WITH US</span>
+          <h2>Ready to Deliver Your Next Landmark Project?</h2>
+          <p>Connect with our U.S. preconstruction and sector leaders for budgeting, feasibility, and delivery strategy.</p>
+        </div>
+        <div class="cta-banner__actions">
+          <a href="contact.html" class="btn btn-gold btn-lg">Request Preconstruction Consult</a>
+          <a href="our-work.html" class="btn btn-outline-light btn-lg">Browse Portfolio</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="siteShellFooter"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/shell.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
