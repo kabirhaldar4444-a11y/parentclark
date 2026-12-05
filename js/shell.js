@@ -29,7 +29,7 @@
       <header class="site-header" id="siteHeader">
         <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
         <div class="container header-inner">
-          <a href="index.html" class="brand-logo" aria-label="Clark Construction Home">${LOGO_HTML}</a>
+          <a href="/" class="brand-logo" aria-label="Clark Construction Home">${LOGO_HTML}</a>
 
           <nav class="main-nav" aria-label="Primary Navigation">
             <ul class="nav-list">
@@ -45,9 +45,9 @@
                   <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"></polyline></svg>
                 </button>
               </li>
-              <li class="nav-item"><a href="our-work.html" class="nav-link ${PAGE === "work" ? "is-current" : ""}">Our Work</a></li>
-              <li class="nav-item"><a href="insights.html" class="nav-link ${PAGE === "insights" ? "is-current" : ""}">Insights</a></li>
-              <li class="nav-item"><a href="careers.html" class="nav-link ${PAGE === "careers" ? "is-current" : ""}">Careers</a></li>
+              <li class="nav-item"><a href="/our-work" class="nav-link ${PAGE === "work" ? "is-current" : ""}">Our Work</a></li>
+              <li class="nav-item"><a href="/insights" class="nav-link ${PAGE === "insights" ? "is-current" : ""}">Insights</a></li>
+              <li class="nav-item"><a href="/careers" class="nav-link ${PAGE === "careers" ? "is-current" : ""}">Careers</a></li>
             </ul>
           </nav>
 
@@ -58,7 +58,7 @@
                 <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
               </svg>
             </button>
-            <a href="contact.html" class="btn btn-gold btn-sm ${PAGE === "contact" ? "is-current-btn" : ""}">Contact Us</a>
+            <a href="/contact" class="btn btn-gold btn-sm ${PAGE === "contact" ? "is-current-btn" : ""}">Contact Us</a>
             <button type="button" id="mobileMenuBtn" class="mobile-toggle" aria-label="Open menu" aria-expanded="false">
               <span></span><span></span><span></span>
             </button>
@@ -72,14 +72,14 @@
 
       <div class="mobile-drawer" id="mobileDrawer" hidden>
         <div class="mobile-drawer__inner">
-          <a href="index.html" class="mobile-nav-link">Home (US / EN)</a>
-          <a href="who-we-are.html" class="mobile-nav-link">Who We Are &amp; Employee Ownership</a>
-          <a href="what-we-do.html" class="mobile-nav-link">What We Do — Sectors &amp; Smart Construction</a>
-          <a href="our-work.html" class="mobile-nav-link">Our Work — Featured Projects</a>
-          <a href="insights.html" class="mobile-nav-link">Insights &amp; Groundbreakers</a>
-          <a href="careers.html" class="mobile-nav-link">Careers</a>
+          <a href="/" class="mobile-nav-link">Home (US / EN)</a>
+          <a href="/who-we-are" class="mobile-nav-link">Who We Are &amp; Employee Ownership</a>
+          <a href="/what-we-do" class="mobile-nav-link">What We Do — Sectors &amp; Smart Construction</a>
+          <a href="/our-work" class="mobile-nav-link">Our Work — Featured Projects</a>
+          <a href="/insights" class="mobile-nav-link">Insights &amp; Groundbreakers</a>
+          <a href="/careers" class="mobile-nav-link">Careers</a>
           <a href="mailto:${CONTACT_EMAIL}" class="mobile-nav-link">${CONTACT_EMAIL}</a>
-          <a href="contact.html" class="btn btn-gold btn-block">Contact Us &amp; Offices</a>
+          <a href="/contact" class="btn btn-gold btn-block">Contact Us &amp; Offices</a>
         </div>
       </div>
     `;
@@ -90,7 +90,13 @@
       <footer class="site-footer">
         <div class="container footer-top">
           <div class="footer-brand">
-            <a href="index.html" class="brand-logo brand-logo--footer" aria-label="Clark Construction Home">${LOGO_HTML}</a>
+            <a href="/" class="footer-brand-lockup" aria-label="Clark Construction Group Home">
+              <span class="brand-logo brand-logo--footer">${LOGO_HTML}</span>
+              <span class="footer-brand-name">
+                <strong>Clark Construction</strong>
+                <span>Group</span>
+              </span>
+            </a>
             <p class="footer-tagline">
               A 100% employee-owned family of construction companies delivering excellence across Buildings, Civil Infrastructure, and Industrial markets.
             </p>
@@ -109,28 +115,28 @@
             <div>
               <h4>What We Do</h4>
               <ul>
-                <li><a href="what-we-do.html#buildings">Buildings</a></li>
-                <li><a href="what-we-do.html#civil">Civil Infrastructure</a></li>
-                <li><a href="what-we-do.html#industrial">Industrial &amp; Energy</a></li>
-                <li><a href="what-we-do.html#special">Special Projects</a></li>
+                <li><a href="/what-we-do#buildings">Buildings</a></li>
+                <li><a href="/what-we-do#civil">Civil Infrastructure</a></li>
+                <li><a href="/what-we-do#industrial">Industrial &amp; Energy</a></li>
+                <li><a href="/what-we-do#special">Special Projects</a></li>
               </ul>
             </div>
             <div>
               <h4>Company</h4>
               <ul>
-                <li><a href="who-we-are.html">Who We Are</a></li>
-                <li><a href="who-we-are.html#safety">Safety &amp; Sustainability</a></li>
-                <li><a href="our-work.html">Our Work</a></li>
-                <li><a href="insights.html">Insights &amp; Newsroom</a></li>
+                <li><a href="/who-we-are">Who We Are</a></li>
+                <li><a href="/who-we-are#safety">Safety &amp; Sustainability</a></li>
+                <li><a href="/our-work">Our Work</a></li>
+                <li><a href="/insights">Insights &amp; Newsroom</a></li>
               </ul>
             </div>
             <div>
               <h4>Connect</h4>
               <ul>
-                <li><a href="contact.html#offices">U.S. District Offices</a></li>
-                <li><a href="careers.html">Careers &amp; Trades</a></li>
-                <li><a href="contact.html">Submit Project Inquiry</a></li>
-                <li><a href="contact.html?mode=subcontractor">Trade Partner Prequalification</a></li>
+                <li><a href="/contact#offices">U.S. District Offices</a></li>
+                <li><a href="/careers">Careers &amp; Trades</a></li>
+                <li><a href="/contact">Submit Project Inquiry</a></li>
+                <li><a href="/contact?mode=subcontractor">Trade Partner Prequalification</a></li>
                 <li><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></li>
               </ul>
             </div>
@@ -140,10 +146,10 @@
         <div class="container footer-bottom">
           <p>&copy; <span id="footerYear"></span> Clark Construction Enterprises Inc. All rights reserved. United States (EN).</p>
           <div class="footer-legal">
-            <a href="who-we-are.html">Privacy Policy</a>
-            <a href="who-we-are.html">Terms of Use</a>
-            <a href="who-we-are.html">Accessibility</a>
-            <a href="who-we-are.html">Ethics &amp; Compliance</a>
+            <a href="/who-we-are">Privacy Policy</a>
+            <a href="/who-we-are">Terms of Use</a>
+            <a href="/who-we-are">Accessibility</a>
+            <a href="/who-we-are">Ethics &amp; Compliance</a>
           </div>
         </div>
       </footer>

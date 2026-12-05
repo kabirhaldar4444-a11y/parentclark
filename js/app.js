@@ -135,37 +135,37 @@
     who: {
       title: "Who We Are",
       desc: "A 100% employee-owned construction leader uniting North American scale with local community commitment since 1906.",
-      cta: { label: "Explore Who We Are", href: "who-we-are.html" },
+      cta: { label: "Explore Who We Are", href: "/who-we-are" },
       col1Title: "Culture & Purpose",
       col1: [
-        { label: "100% Employee Ownership", href: "who-we-are.html" },
-        { label: "Safety: A Way of Life", href: "who-we-are.html#safety" },
-        { label: "Company History (1906–2026)", href: "who-we-are.html#history" },
-        { label: "Community & Sustainability", href: "who-we-are.html#safety" }
+        { label: "100% Employee Ownership", href: "/who-we-are" },
+        { label: "Safety: A Way of Life", href: "/who-we-are#safety" },
+        { label: "Company History (1906–2026)", href: "/who-we-are#history" },
+        { label: "Community & Sustainability", href: "/who-we-are#safety" }
       ],
       col2Title: "Operations",
       col2: [
-        { label: "U.S. District Offices", href: "contact.html#offices" },
-        { label: "Insights & Newsroom", href: "insights.html" },
-        { label: "Careers & Trades", href: "careers.html" }
+        { label: "U.S. District Offices", href: "/contact#offices" },
+        { label: "Insights & Newsroom", href: "/insights" },
+        { label: "Careers & Trades", href: "/careers" }
       ]
     },
     what: {
       title: "What We Do",
       desc: "Integrated preconstruction, self-perform craft, modular fabrication, and virtual construction across every sector.",
-      cta: { label: "Explore What We Do", href: "what-we-do.html" },
+      cta: { label: "Explore What We Do", href: "/what-we-do" },
       col1Title: "Market Sectors",
       col1: [
-        { label: "Buildings (Aviation, Health, Civic)", href: "what-we-do.html#buildings", sector: "buildings" },
-        { label: "Civil Infrastructure", href: "what-we-do.html#civil", sector: "civil" },
-        { label: "Industrial & Clean Energy", href: "what-we-do.html#industrial", sector: "industrial" },
-        { label: "Special Projects Division", href: "what-we-do.html#special", sector: "special" }
+        { label: "Buildings (Aviation, Health, Civic)", href: "/what-we-do#buildings", sector: "buildings" },
+        { label: "Civil Infrastructure", href: "/what-we-do#civil", sector: "civil" },
+        { label: "Industrial & Clean Energy", href: "/what-we-do#industrial", sector: "industrial" },
+        { label: "Special Projects Division", href: "/what-we-do#special", sector: "special" }
       ],
       col2Title: "Smart Delivery",
       col2: [
-        { label: "Delivery Methods (CMAR, DB, P3, EPC)", href: "what-we-do.html#delivery" },
-        { label: "5D BIM & Smart Construction", href: "what-we-do.html#innovation" },
-        { label: "Featured U.S. Projects", href: "our-work.html" }
+        { label: "Delivery Methods (CMAR, DB, P3, EPC)", href: "/what-we-do#delivery" },
+        { label: "5D BIM & Smart Construction", href: "/what-we-do#innovation" },
+        { label: "Featured U.S. Projects", href: "/our-work" }
       ]
     }
   };
@@ -348,9 +348,9 @@
     const pCta = document.getElementById("heroPrimaryCta");
     const sCta = document.getElementById("heroSecondaryCta");
     pCta.textContent = s.primaryCta.label;
-    pCta.href = s.primaryCta.href || "who-we-are.html";
+    pCta.href = s.primaryCta.href || "/who-we-are";
     sCta.textContent = s.secondaryCta.label;
-    sCta.href = s.secondaryCta.href || "our-work.html";
+    sCta.href = s.secondaryCta.href || "/our-work";
   }
 
   function goToHeroSlide(index) {
@@ -1036,8 +1036,8 @@
       closeModal("searchModal");
       if (action === "project") openProjectModal(id);
       else if (action === "insight") openInsightModal(id);
-      else if (action === "sector") window.location.href = `what-we-do.html#${id}`;
-      else if (action === "office") window.location.href = `contact.html#offices`;
+      else if (action === "sector") window.location.href = `/what-we-do#${id}`;
+      else if (action === "office") window.location.href = `/contact#offices`;
     });
   }
 

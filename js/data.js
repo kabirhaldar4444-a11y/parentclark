@@ -34,8 +34,8 @@ window.SITE_DATA = {
       title: "Building a Better Future, Together.",
       subtitle:
         "From iconic skylines and mission-critical healthcare to next-generation clean energy, our employee-owners deliver certainty at every scale.",
-      primaryCta: { label: "Read Story", href: "who-we-are.html" },
-      secondaryCta: { label: "Explore Our Work", href: "our-work.html" },
+      primaryCta: { label: "Read Story", href: "/who-we-are" },
+      secondaryCta: { label: "Explore Our Work", href: "/our-work" },
       video: "https://www.pcl.com/content/dam/header-videos/LA-Night.mp4",
       image: "assets/images/pcl/nisku-mod-yard.jpg",
       remoteImage: "https://www.pcl.com/content/dam/people-working/PCL%20-%20Nisku%20Mod%20Yard%20-%20June%2010,%202016-57-min.jpg",
@@ -51,8 +51,8 @@ window.SITE_DATA = {
       title: "Engineering Connections That Move Communities.",
       subtitle:
         "Complex bridges, airport concourses, dam replacements, and municipal water systems built with precision and zero-incident safety discipline.",
-      primaryCta: { label: "Read Story", href: "our-work.html?sector=Civil" },
-      secondaryCta: { label: "Civil Capabilities", href: "what-we-do.html#civil" },
+      primaryCta: { label: "Read Story", href: "/our-work?sector=Civil" },
+      secondaryCta: { label: "Civil Capabilities", href: "/what-we-do#civil" },
       video: "https://www.pcl.com/content/dam/videos/American%20Flag%20Video%20(2).mp4",
       image: "assets/images/pcl/tempe-town-lake.jpg",
       remoteImage: "https://www.pcl.com/content/dam/pcl-projects/project-main-photos/Tempe%20Town%20Lake%20Dam%20Replacement%20(2)-min.jpg",
@@ -68,8 +68,8 @@ window.SITE_DATA = {
       title: "Data-Driven Delivery for a Greener Future.",
       subtitle:
         "Combining modular prefabrication, 5D BIM digital twins, and renewable infrastructure to decarbonize the built environment.",
-      primaryCta: { label: "Read Story", href: "what-we-do.html#innovation" },
-      secondaryCta: { label: "Partner With Us", href: "contact.html" },
+      primaryCta: { label: "Read Story", href: "/what-we-do#innovation" },
+      secondaryCta: { label: "Partner With Us", href: "/contact" },
       video: "https://www.pcl.com/content/dam/videos/Sustainability%20Header.mp4",
       image: "assets/images/pcl/renewable-solar.jpg",
       remoteImage: "https://www.pcl.com/content/dam/pcl-projects/project-main-photos/Renewable%20Energy%20Solar%20Stock%202.jpg",
