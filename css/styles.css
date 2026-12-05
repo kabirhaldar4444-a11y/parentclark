@@ -329,6 +329,33 @@ textarea:focus-visible {
   flex-shrink: 0;
 }
 
+.brand-logo__img {
+  display: block;
+  height: 46px;
+  width: auto;
+  max-width: 215px;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transition: transform var(--transition), opacity var(--transition);
+}
+.brand-logo:hover .brand-logo__img {
+  transform: translateY(-1px);
+  opacity: 0.92;
+}
+
+.brand-logo--footer {
+  padding: 0.6rem 1rem;
+  background: var(--white);
+  border-radius: var(--radius-md);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+}
+.brand-logo--footer .brand-logo__img {
+  height: 44px;
+  max-width: 205px;
+  mix-blend-mode: normal;
+}
+
 .brand-text {
   display: flex;
   flex-direction: column;
@@ -1582,6 +1609,34 @@ textarea:focus-visible {
   color: var(--ink-400);
 }
 
+.office-email,
+.inline-email-link {
+  color: var(--green-700);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.office-email:hover,
+.inline-email-link:hover {
+  color: var(--green-950);
+}
+
+.direct-email-callout {
+  margin: 0 0 1rem;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: var(--surface-50);
+  border: 1px solid var(--border-200);
+  font-size: 0.88rem;
+  color: var(--ink-800);
+}
+.direct-email-callout a {
+  color: var(--green-700);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
 .careers-card {
   background: var(--green-950);
   color: var(--white);
@@ -1679,6 +1734,21 @@ textarea:focus-visible {
   margin: 1rem 0 1.25rem;
   font-size: 0.9rem;
   max-width: 42ch;
+}
+
+.footer-contact {
+  margin: 0 0 1.25rem;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.88);
+}
+.footer-contact a {
+  color: var(--gold-500);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.footer-contact a:hover {
+  color: var(--white);
 }
 
 .newsletter-form {
@@ -1983,8 +2053,20 @@ textarea:focus-visible {
 }
 
 @media (max-width: 680px) {
+  .brand-logo__img {
+    height: 36px;
+    max-width: 165px;
+  }
+  .brand-logo--footer .brand-logo__img {
+    height: 38px;
+  }
   .utility-bar__left {
     display: none;
+  }
+  .utility-bar__right {
+    flex-wrap: wrap;
+    gap: 0.65rem 1rem;
+    padding: 0.35rem 0;
   }
   .section {
     padding: 3.75rem 0;

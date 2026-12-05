@@ -877,7 +877,7 @@
           <span class="office-roles">${o.openRoles} Open Roles</span>
         </div>
         <p class="office-role">${escapeHtml(o.role)}</p>
-        <div class="office-meta">${escapeHtml(o.address)}<br />${escapeHtml(o.phone)}</div>
+        <div class="office-meta">${escapeHtml(o.address)}<br />${escapeHtml(o.phone)} &bull; <a href="mailto:${escapeHtml(o.email || DATA.brand.email)}" class="office-email">${escapeHtml(o.email || DATA.brand.email)}</a></div>
       </div>`
       )
       .join("");
@@ -893,20 +893,22 @@
     if (!topic || !title || !sub) return;
     fb.textContent = "";
 
+    const emailLink = `<a href="mailto:${escapeHtml(DATA.brand.email)}" class="inline-email-link">${escapeHtml(DATA.brand.email)}</a>`;
+
     if (mode === "careers") {
       topic.value = "Careers";
       title.textContent = "Join Our Employee-Owned Team";
-      sub.textContent = "Connect directly with U.S. talent acquisition for project management, engineering, and skilled trades.";
+      sub.innerHTML = `Connect directly with U.S. talent acquisition for project management, engineering, and skilled trades &mdash; or email ${emailLink}.`;
     } else if (mode === "subcontractor") {
       topic.value = "Subcontractor";
       title.textContent = "Trade Partner & Subcontractor Prequalification";
-      sub.textContent = "Register your trade firm to bid upcoming U.S. Buildings, Civil, and Industrial scopes.";
+      sub.innerHTML = `Register your trade firm to bid upcoming U.S. Buildings, Civil, and Industrial scopes &mdash; or email ${emailLink}.`;
     } else {
       if (mode && Array.from(topic.options).some((o) => o.value === mode)) {
         topic.value = mode;
       }
       title.textContent = "Start a Conversation With Our Team";
-      sub.textContent = "Tell us about your upcoming project, preconstruction budget, or partnership inquiry.";
+      sub.innerHTML = `Tell us about your upcoming project, preconstruction budget, or partnership inquiry &mdash; or email ${emailLink}.`;
     }
     openModal("rfpModal");
   }
@@ -964,7 +966,7 @@
           return;
         }
         fb.className = "form-feedback is-success";
-        fb.textContent = `Thank you, ${name}. Your inquiry has been routed to our U.S. ${document.getElementById("rfpTopic").value} desk.`;
+        fb.textContent = `Thank you, ${name}. Your inquiry has been routed to our U.S. ${document.getElementById("rfpTopic").value} desk (${DATA.brand.email}).`;
         e.target.reset();
       });
     }
@@ -988,7 +990,7 @@
           return;
         }
         fb.className = "form-feedback is-success";
-        fb.textContent = `Thank you, ${name}. Our U.S. ${document.getElementById("cpTopic").value} leadership team will respond within 1 business day.`;
+        fb.textContent = `Thank you, ${name}. Our U.S. ${document.getElementById("cpTopic").value} leadership team (${DATA.brand.email}) will respond within 1 business day.`;
         e.target.reset();
       });
     }

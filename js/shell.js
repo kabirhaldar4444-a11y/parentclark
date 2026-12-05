@@ -5,59 +5,31 @@
   "use strict";
 
   const PAGE = document.body.dataset.page || "home";
+  const CONTACT_EMAIL =
+    (window.SITE_DATA && window.SITE_DATA.brand && window.SITE_DATA.brand.email) ||
+    "contact@clarkgrouppartners.com";
+  const BRAND_LOGO =
+    (window.SITE_DATA && window.SITE_DATA.brand && window.SITE_DATA.brand.logo) ||
+    "logo.png";
   const headerMount = document.getElementById("siteShellHeader");
   const footerMount = document.getElementById("siteShellFooter");
 
-  const LOGO_SVG = `
-    <span class="brand-emblem" aria-hidden="true">
-      <svg width="44" height="30" viewBox="0 0 44 30" fill="none">
-        <rect x="1" y="1" width="42" height="28" rx="14" fill="#006330" stroke="#FFC525" stroke-width="2"></rect>
-        <path d="M26 10.2a6.2 6.2 0 1 0 0 9.6" stroke="#FFC525" stroke-width="3.2" stroke-linecap="round"></path>
-        <circle cx="32" cy="15" r="2.2" fill="#FFFFFF"></circle>
-      </svg>
-    </span>
-    <span class="brand-text">
-      <strong>CLARK</strong>
-      <span>CONSTRUCTION</span>
-    </span>`;
+  const LOGO_HTML = `
+    <img
+      src="${BRAND_LOGO}"
+      alt="Clark Construction — Building Today. Creating Tomorrow."
+      class="brand-logo__img"
+      decoding="async"
+    />`;
 
   if (headerMount) {
     headerMount.innerHTML = `
       <a class="skip-link" href="#main-content">Skip to main content</a>
 
-      <div class="utility-bar">
-        <div class="container utility-bar__inner">
-          <div class="utility-bar__left">
-            <span class="utility-pill">
-              <span class="pulse-dot" aria-hidden="true"></span>
-              100% Employee-Owned &bull; Safety: A Way of Life
-            </span>
-          </div>
-          <div class="utility-bar__right">
-            <a href="contact.html#offices" class="utility-link">Offices</a>
-            <a href="insights.html" class="utility-link">Newsroom</a>
-            <a href="contact.html?mode=subcontractor" class="utility-link">Subcontractors</a>
-            <div class="region-selector">
-              <button type="button" id="regionToggle" class="region-btn" aria-haspopup="listbox" aria-expanded="false">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
-                  <circle cx="12" cy="12" r="10"></circle>
-                  <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
-                </svg>
-                <span id="currentRegionLabel">United States (EN)</span>
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
-                  <polyline points="6 9 12 15 18 9"></polyline>
-                </svg>
-              </button>
-              <ul id="regionMenu" class="region-menu" role="listbox" hidden></ul>
-            </div>
-          </div>
-        </div>
-      </div>
-
       <header class="site-header" id="siteHeader">
         <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
         <div class="container header-inner">
-          <a href="index.html" class="brand-logo" aria-label="Clark Construction Home">${LOGO_SVG}</a>
+          <a href="index.html" class="brand-logo" aria-label="Clark Construction Home">${LOGO_HTML}</a>
 
           <nav class="main-nav" aria-label="Primary Navigation">
             <ul class="nav-list">
@@ -106,6 +78,7 @@
           <a href="our-work.html" class="mobile-nav-link">Our Work — Featured Projects</a>
           <a href="insights.html" class="mobile-nav-link">Insights &amp; Groundbreakers</a>
           <a href="careers.html" class="mobile-nav-link">Careers</a>
+          <a href="mailto:${CONTACT_EMAIL}" class="mobile-nav-link">${CONTACT_EMAIL}</a>
           <a href="contact.html" class="btn btn-gold btn-block">Contact Us &amp; Offices</a>
         </div>
       </div>
@@ -117,9 +90,12 @@
       <footer class="site-footer">
         <div class="container footer-top">
           <div class="footer-brand">
-            <a href="index.html" class="brand-logo brand-logo--footer">${LOGO_SVG}</a>
+            <a href="index.html" class="brand-logo brand-logo--footer" aria-label="Clark Construction Home">${LOGO_HTML}</a>
             <p class="footer-tagline">
               A 100% employee-owned family of construction companies delivering excellence across Buildings, Civil Infrastructure, and Industrial markets.
+            </p>
+            <p class="footer-contact">
+              Direct Inquiries: <a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a>
             </p>
             <form id="newsletterForm" class="newsletter-form" novalidate>
               <label for="newsletterEmail" class="sr-only">Subscribe to Groundbreakers Insights</label>
@@ -155,6 +131,7 @@
                 <li><a href="careers.html">Careers &amp; Trades</a></li>
                 <li><a href="contact.html">Submit Project Inquiry</a></li>
                 <li><a href="contact.html?mode=subcontractor">Trade Partner Prequalification</a></li>
+                <li><a href="mailto:${CONTACT_EMAIL}">${CONTACT_EMAIL}</a></li>
               </ul>
             </div>
           </div>
@@ -190,7 +167,7 @@
           <button type="button" class="modal-close" data-close-modal="rfpModal" aria-label="Close inquiry form">&times;</button>
           <span class="section-kicker">DIRECT CONNECT</span>
           <h3 id="rfpModalTitle">Start a Conversation With Our Team</h3>
-          <p class="modal-subtitle" id="rfpModalSubtitle">Tell us about your upcoming project, prequalification interest, or career inquiry.</p>
+          <p class="modal-subtitle" id="rfpModalSubtitle">Tell us about your upcoming project, prequalification interest, or career inquiry &mdash; or email <a href="mailto:${CONTACT_EMAIL}" class="inline-email-link">${CONTACT_EMAIL}</a>.</p>
           <form id="rfpForm" class="rfp-form" novalidate>
             <div class="form-row">
               <div class="form-field">

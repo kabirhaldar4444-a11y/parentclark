@@ -7,10 +7,11 @@ window.SITE_DATA = {
   brand: {
     name: "Clark Construction",
     shortName: "CLARK",
+    logo: "logo.png",
     tagline: "Building a Better Future, Together.",
     regionLabel: "United States (EN)",
     ownershipBadge: "100% Employee-Owned",
-    email: "us-inquiries@clarkconstruction.example",
+    email: "contact@clarkgrouppartners.com",
     phone: "+1 (800) 555-0194",
     hq: "Bethesda & Denver — U.S. National Operations"
   },
