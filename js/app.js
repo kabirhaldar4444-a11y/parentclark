@@ -79,7 +79,13 @@
   function closeModal(id) {
     const modal = document.getElementById(id);
     if (!modal) return;
+    const wasOpen = !modal.hidden;
     modal.hidden = true;
+    const nextModalId = modal.dataset.nextModal;
+    if (wasOpen && nextModalId) {
+      openModal(nextModalId);
+      return;
+    }
     const anyOpen = document.querySelector(".modal-backdrop:not([hidden])");
     if (!anyOpen) document.body.style.overflow = "";
   }

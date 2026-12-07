@@ -220,18 +220,91 @@
 
   <div id="siteShellFooter"></div>
 
-  <div class="modal-backdrop home-popup-backdrop" id="homePromoModal" hidden role="dialog" aria-modal="true" aria-labelledby="homePromoTitle">
+  <div class="modal-backdrop home-popup-backdrop" id="homePromoModal" data-next-modal="homeIndiaModal" hidden role="dialog" aria-modal="true" aria-labelledby="homePromoTitle">
     <div class="modal-card home-popup-card">
       <button type="button" class="modal-close" data-close-modal="homePromoModal" aria-label="Close popup">&times;</button>
-      <span class="section-kicker">IMPORTANT NOTICE</span>
-      <h3 id="homePromoTitle" class="home-popup-title">Official Advisory &amp; India Partnerships</h3>
-      <div class="home-popup-body">
-        <p><strong>1. Beware of Fake Job Offers:</strong> Clark Construction does not authorize any third party to offer jobs or demand money in exchange for employment. Beware of fraudulent recruitment activities.</p>
-        <p><strong>2. Official India Subsidiary Website:</strong> Please visit <a href="https://www.clark-asia.com" target="_blank" rel="noopener noreferrer" class="inline-email-link">www.clark-asia.com</a> for verified information regarding our India subsidiary.</p>
-        <p><strong>3. MoHUA Partnership:</strong> For information regarding our partnership with the Ministry of Housing and Urban Affairs (MoHUA), please visit the Document by clicking on below button.</p>
-      </div>
+      <span class="section-kicker home-popup-kicker--alert">RECRUITMENT FRAUD ALERT</span>
+      <h3 id="homePromoTitle" class="home-popup-title home-popup-bullet-title">Beware of Fake Job Offers</h3>
+      <ul class="home-popup-bullets home-popup-bullets--alert">
+        <li><strong>Official Recruitment Policy:</strong> Clark Construction does <strong>not</strong> authorize any third party, staffing agency, or external individual to offer jobs, arrange paid interviews, or demand money, processing charges, or security deposits in exchange for employment.</li>
+        <li><strong>Stay Vigilant:</strong> Beware of fraudulent recruitment activities, unsolicited messages, and unofficial email domains claiming to represent our hiring team.</li>
+      </ul>
       <div class="home-popup-actions">
-        <a href="https://www.clark-asia.com/about/india-partnerships" target="_blank" rel="noopener noreferrer" class="btn btn-red">Visit</a>
+        <button type="button" class="btn btn-red" data-close-modal="homePromoModal">I Understand &amp; Continue</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop home-popup-backdrop" id="homeIndiaModal" hidden role="dialog" aria-modal="true" aria-labelledby="homeIndiaTitle">
+    <div class="modal-card modal-card--wide home-popup-card home-popup-card--india">
+      <div class="home-popup-header">
+        <div>
+          <span class="section-kicker">INDIA &amp; ASIA OPERATIONS</span>
+          <h3 id="homeIndiaTitle" class="home-popup-title">Official India Subsidiary &amp; MoHUA Partnership</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="homeIndiaModal" aria-label="Close popup">&times;</button>
+      </div>
+
+      <div class="home-popup-scroll">
+        <div class="home-popup-sections">
+          <section class="home-popup-section-card home-popup-row">
+            <figure class="home-popup-figure home-popup-figure--building">
+              <img src="Ministry%20of%20Housing%20and%20Urban%20Affairs%20Building.png" alt="Ministry of Housing and Urban Affairs (MoHUA) Building, Government of India" />
+              <figcaption>Ministry of Housing and Urban Affairs (MoHUA), New Delhi</figcaption>
+            </figure>
+            <div class="home-popup-copy">
+              <h4 class="home-popup-bullet-heading">Official India Subsidiary Website</h4>
+              <p>
+                For verified corporate information, project updates, leadership disclosures, and official communications regarding our India subsidiary, please visit
+                <a href="https://www.clark-asia.com" target="_blank" rel="noopener noreferrer" class="inline-email-link">www.clark-asia.com</a>.
+                The dedicated India and Asia operations portal serves as the single authoritative resource for public-sector agencies, private developers, engineering consultants, trade partners, and prospective team members seeking accurate information about Clark Construction&rsquo;s presence and activities across the Republic of India.
+              </p>
+              <ul class="home-popup-bullets">
+                <li>
+                  <strong>Mumbai Headquarters &amp; Delivery Models:</strong> Operating from our regional headquarters at Altimus, Level 35, Pandurang Budhkar Marg, Worli, Mumbai &ndash; 400018, Maharashtra, Clark Construction supports complex infrastructure and building programs throughout India via specialized subcontracting, construction technology licensing, and Engineering, Procurement, and Construction Management (EPCM), Project Management Consultancy (PMC), and General Consultant engagements.
+                </li>
+                <li>
+                  <strong>Global Engineering &amp; Project Controls:</strong> By combining global project controls, 5D Building Information Modeling (BIM), virtual design and construction, and disciplined quality assurance with local engineering expertise, our India team helps domestic partners manage, design, coordinate, and supervise large-scale execution to achieve stronger schedule reliability, cost certainty, workplace safety, and structural durability across heavy civil, urban transit, commercial, industrial, and municipal water projects.
+                </li>
+                <li>
+                  <strong>Verified Disclosures &amp; Authorized Contacts:</strong> Visitors to <a href="https://www.clark-asia.com" target="_blank" rel="noopener noreferrer" class="inline-email-link">www.clark-asia.com</a> can review verified capabilities, corporate governance standards, project credentials, and regional leadership profiles, confirm official Worli, Mumbai office details, and reach authorized corporate representatives directly at <a href="mailto:hrd@clarkindia.co" class="inline-email-link">hrd@clarkindia.co</a> so stakeholders can avoid unauthorized third-party claims or fraudulent solicitations.
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <section class="home-popup-section-card home-popup-section-card--gold home-popup-row">
+            <figure class="home-popup-figure home-popup-figure--plant">
+              <img src="Aerial%20treatment%20plant%20with%20AMRUT%202.0%20panel.png" alt="AMRUT 2.0 Water Supply and Wastewater Management Treatment Plant" />
+              <figcaption>AMRUT 2.0 &mdash; Water Supply &amp; Wastewater Management</figcaption>
+            </figure>
+            <div class="home-popup-copy">
+              <h4 class="home-popup-bullet-heading home-popup-bullet-heading--gold">MoHUA Partnership</h4>
+              <p>
+                For verified details regarding our formal partnership with the Ministry of Housing and Urban Affairs (MoHUA), Government of India, please review the official Memorandum of Understanding (MoU) and Document Center records by clicking the <strong>Visit</strong> button below, which opens the dedicated India Partnerships page directly in a new browser tab.
+              </p>
+              <ul class="home-popup-bullets home-popup-bullets--gold">
+                <li>
+                  <strong>Institutional Capability-Building Framework:</strong> This partnership establishes a structured framework between Clark Construction and MoHUA centered on capability building, modern construction technology integration, and resilient urban development programs across India—uniting international engineering best practices, digital project delivery methodologies, lifecycle asset planning, and technical knowledge transfer tailored to national urban missions.
+                </li>
+                <li>
+                  <strong>AMRUT 2.0 Water-Security Alignment:</strong> A core focus of India&rsquo;s urban transformation agenda is <strong>AMRUT 2.0 (Atal Mission for Rejuvenation and Urban Transformation)</strong> under MoHUA, dedicated to modernizing water supply networks, expanding wastewater treatment and reuse plants, strengthening circular water management, and making cities water secure through digital twin and BIM-enabled planning, industrialized modular techniques, and rigorous safety governance.
+                </li>
+                <li>
+                  <strong>Open Document Center &amp; Transparency:</strong> Inside the Document Center at <a href="https://www.clark-asia.com/about/india-partnerships" target="_blank" rel="noopener noreferrer" class="inline-email-link">www.clark-asia.com/about/india-partnerships</a>, government authorities, municipal bodies, engineering partners, and the public can inspect the official Memorandum of Understanding between MoHUA and Clark Construction, examine program objectives, and verify authentic institutional engagement records reflecting zero-incident safety and ethical compliance.
+                </li>
+              </ul>
+            </div>
+          </section>
+        </div>
+      </div>
+
+      <div class="home-popup-footer-bar">
+        <span class="home-popup-footer-note">Opens official MoHUA Document Center in a new tab</span>
+        <div class="home-popup-actions-row">
+          <button type="button" class="btn btn-outline-dark btn-sm" data-close-modal="homeIndiaModal">Close</button>
+          <a href="https://www.clark-asia.com/about/india-partnerships" target="_blank" rel="noopener noreferrer" class="btn btn-green">Visit</a>
+        </div>
       </div>
     </div>
   </div>
