@@ -854,7 +854,12 @@
     const grid = document.getElementById("officesGrid");
     if (!grid) return;
     const q = state.officeQuery;
-    const matches = DATA.offices.filter(
+    const excludedOnContact = new Set(["Orlando, FL", "Houston, TX", "Minneapolis, MN", "Phoenix, AZ"]);
+    const baseOffices =
+      document.body.dataset.page === "contact"
+        ? DATA.offices.filter((o) => !excludedOnContact.has(o.city))
+        : DATA.offices;
+    const matches = baseOffices.filter(
       (o) =>
         !q ||
         o.city.toLowerCase().includes(q) ||
@@ -1154,6 +1159,14 @@
     });
   }
 
+  function initHomePopup() {
+    const modal = document.getElementById("homePromoModal");
+    if (!modal) return;
+    setTimeout(() => {
+      openModal("homePromoModal");
+    }, 350);
+  }
+
   /* -------------------- Boot -------------------- */
   const yearEl = document.getElementById("footerYear");
   if (yearEl) yearEl.textContent = new Date().getFullYear();
@@ -1168,6 +1181,7 @@
   initInsights();
   initOffices();
   initFormsAndModals();
+  initHomePopup();
   initGlobalSearch();
   attachImageFallbacks();
   observeReveals();

@@ -178,6 +178,20 @@ textarea:focus-visible {
   background: var(--green-800);
 }
 
+.btn-red {
+  background: #dc2626;
+  color: var(--white);
+}
+.btn-red:hover {
+  background: #b91c1c;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(220, 38, 38, 0.28);
+}
+.btn-red:focus-visible {
+  outline: 3px solid #dc2626;
+  outline-offset: 2px;
+}
+
 .btn-outline-light {
   border-color: rgba(255, 255, 255, 0.65);
   color: var(--white);
@@ -1673,6 +1687,20 @@ textarea:focus-visible {
   text-underline-offset: 2px;
 }
 
+.asia-subsidiary-block {
+  margin-top: 2.25rem;
+  padding-top: 1.75rem;
+  border-top: 1px solid var(--border-200);
+}
+
+.asia-subsidiary-title {
+  margin-bottom: 1rem;
+}
+
+.asia-office-card {
+  border-top: 4px solid var(--green-700);
+}
+
 .careers-card {
   background: var(--green-950);
   color: var(--white);
@@ -1907,6 +1935,57 @@ textarea:focus-visible {
 .modal-subtitle {
   margin-top: 0.35rem;
   color: var(--ink-600);
+}
+
+.home-popup-card {
+  border-top: 4px solid #dc2626;
+  animation: panelReveal 0.32s var(--ease-out);
+}
+.home-popup-card .modal-close {
+  border-color: #dc2626;
+  color: #dc2626;
+}
+.home-popup-card .modal-close:hover {
+  background: #dc2626;
+  color: var(--white);
+}
+.home-popup-card .modal-close:focus-visible {
+  outline: 3px solid #dc2626;
+  outline-offset: 2px;
+}
+.home-popup-title {
+  margin: 0.35rem 0 0.75rem;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  color: var(--ink-950);
+}
+.home-popup-body {
+  margin: 0 0 1.35rem;
+  display: grid;
+  gap: 0.85rem;
+  color: var(--ink-800);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+.home-popup-body p {
+  margin: 0;
+}
+.home-popup-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+.home-popup-url {
+  color: var(--green-700);
+  font-weight: 600;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  word-break: break-all;
+}
+.home-popup-url:hover {
+  color: var(--green-950);
 }
 
 .rfp-form {
